@@ -1,0 +1,9 @@
+# TK-KODE v4.0 dependencies
+# Tested against: numpy 2.4.4, scipy 1.17.1, pandas 3.0.2, Python 3.12
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7   # optional: only needed for plot_subject_fits() / plot_cohort_spaghetti()
+
+# Dev / test only
+pytest>=7.0
